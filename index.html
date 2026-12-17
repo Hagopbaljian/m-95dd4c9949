@@ -32,6 +32,7 @@ border:1px solid var(--line);border-radius:18px;padding:26px 22px;min-height:150
 @keyframes ciFlip{0%,16%,100%{transform:none}8%{transform:rotate(360deg) scale(1.15)}}
 @keyframes ciFloat{0%,16%,100%{transform:none}4%{transform:translate(4px,-8px) rotate(6deg)}9%{transform:translate(-4px,-12px) rotate(-6deg)}14%{transform:translate(0,-3px)}}
 .cat:hover .ci{animation:ciPulse 1s ease both;}
+.cat .ci,.cat:hover .ci{animation:none!important}
 @media (prefers-reduced-motion:reduce){.cat .ci{animation:none!important}}
 .cat b{font-family:var(--u);font-size:18px;line-height:1.2;margin-top:18px;display:block}
 .cat small{color:var(--mut);font-weight:600;font-size:13px}
